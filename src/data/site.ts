@@ -86,9 +86,21 @@ export const media = [
 
 export const talks = [
   {
+    title: 'Shop Pay Goes Agentic',
+    event: 'Retailgentic',
+    date: 'December 2026',
+    publishedAt: '2026-12-02T21:00:15-08:00',
+    visual: 'Agentic',
+    tone: 'blue',
+    description: 'A conversation on the evolution of Shop Pay, agentic commerce, WebMCP, UCP, and shop.dev.',
+    href: 'https://www.youtube.com/watch?v=wZ32V89EULY',
+    embed: 'https://www.youtube-nocookie.com/embed/wZ32V89EULY'
+  },
+  {
     title: 'Agents Are the New Users',
     event: 'The London Fintech Podcast',
-    year: '2026',
+    date: 'November 2026',
+    publishedAt: '2026-11-04T21:00:38-08:00',
     visual: 'Agentic',
     tone: 'blue',
     description: 'What it takes for AI agents to shop and pay, from product data and checkout wallets to trust, fraud, and liability.',
@@ -98,7 +110,8 @@ export const talks = [
   {
     title: 'Agentic Commerce',
     event: 'Stripe Tour New York',
-    year: '2025',
+    date: 'September 2025',
+    publishedAt: '2025-10-02T13:12:12-07:00',
     visual: 'Agentic',
     tone: 'rose',
     description: 'How AI agents are reshaping commerce and what it means for payments infrastructure.',
@@ -108,7 +121,7 @@ export const talks = [
   {
     title: 'Fast, Cheap, Global: Local Payment Methods',
     event: 'Stripe Sessions',
-    year: '2025',
+    date: 'May 2025',
     visual: 'LPMs',
     tone: 'green',
     description: 'Building payment infrastructure that adapts to local preferences across global markets.',
@@ -118,7 +131,8 @@ export const talks = [
   {
     title: 'Shopify Markets',
     event: 'Shopify Editions',
-    year: 'June 2024',
+    date: 'June 2024',
+    publishedAt: '2024-06-24T04:50:10-07:00',
     visual: 'Markets',
     tone: 'gold',
     description: 'A walkthrough of Shopify Markets and international selling.',
@@ -128,7 +142,8 @@ export const talks = [
   {
     title: 'Building for a Global Audience',
     event: 'Shopify Unite',
-    year: '2019',
+    date: 'June 2019',
+    publishedAt: '2019-06-25T08:01:00-07:00',
     visual: 'Unite',
     tone: 'gold',
     description: 'Lessons from building international commerce tools for millions of merchants.',

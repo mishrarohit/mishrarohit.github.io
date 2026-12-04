@@ -95,7 +95,8 @@ const structuredData = [
         description: talk.description,
         url: talk.href,
         embedUrl: talk.embed,
-        datePublished: talk.year === 'June 2024' ? '2024-06-01' : /^\d{4}$/.test(talk.year) ? `${talk.year}-01-01` : undefined,
+        datePublished: 'publishedAt' in talk ? talk.publishedAt : undefined,
+        uploadDate: talk.embed && 'publishedAt' in talk ? talk.publishedAt : undefined,
         publisher: talk.event
       }))
     ],

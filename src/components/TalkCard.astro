@@ -2,7 +2,7 @@
 interface Props {
   title: string;
   event: string;
-  year: string;
+  date: string;
   visual: string;
   tone: 'green' | 'gold' | 'blue' | 'rose';
   description: string;
@@ -11,7 +11,7 @@ interface Props {
   image?: string;
 }
 
-const { title, event, year, visual, tone, href, embed, image } = Astro.props;
+const { title, event, date, visual, tone, href, embed, image } = Astro.props;
 ---
 
 <article class="talk-card visual-card talk-card-compact">
@@ -39,7 +39,7 @@ const { title, event, year, visual, tone, href, embed, image } = Astro.props;
   <div class="talk-caption">
     <div>
       <h3><a href={href} target="_blank" rel="noopener noreferrer">{title}</a></h3>
-      <p class="talk-meta">{event} · {year}</p>
+      <p class="talk-meta">{event} · {date}</p>
     </div>
     <a class="talk-arrow" href={href} target="_blank" rel="noopener noreferrer" aria-label={`Open ${title}`}>
       ↗
