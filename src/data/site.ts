@@ -86,6 +86,17 @@ export const media = [
 
 export const talks = [
   {
+    title: "Shopify Payments Hit $1 Trillion. Here's How They're Fighting Fraud.",
+    event: 'The Unofficial Shopify Podcast',
+    date: 'December 2026',
+    publishedAt: '2026-12-15T12:33:48-08:00',
+    visual: 'Fraud',
+    tone: 'green',
+    description: 'Kurt Elster and Rohit Mishra discuss how Shopify detects card testing, lets merchants set fraud rules at checkout, and builds evidence for disputes.',
+    href: 'https://www.youtube.com/watch?v=KyOWLUk_ZUM',
+    embed: 'https://www.youtube-nocookie.com/embed/KyOWLUk_ZUM'
+  },
+  {
     title: 'Shop Pay Goes Agentic',
     event: 'Retailgentic',
     date: 'December 2026',

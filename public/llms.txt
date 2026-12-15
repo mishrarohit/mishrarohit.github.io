@@ -19,6 +19,7 @@ Canonical site: https://www.rohitmishra.me/
 
 ## Talks
 
+- Shopify Payments Hit $1 Trillion. Here's How They're Fighting Fraud. — The Unofficial Shopify Podcast, December 2026 — https://www.youtube.com/watch?v=KyOWLUk_ZUM
 - Shop Pay Goes Agentic — Retailgentic, December 2026 — https://www.youtube.com/watch?v=wZ32V89EULY
 - Agents Are the New Users — The London Fintech Podcast, November 2026 — https://www.youtube.com/watch?v=LlDMdHucIdc
 - Agentic Commerce — Stripe Tour New York, September 2025 — https://www.youtube.com/watch?v=_Gi3to6aUCQ&t=1539s
